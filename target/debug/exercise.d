@@ -1,0 +1,1 @@
+C:\Training_workshop\rust-beginners-course\target\debug\exercise.exe: C:\Training_workshop\rust-beginners-course\section_02_control_ownership\exercise\src\calculate.rs C:\Training_workshop\rust-beginners-course\section_02_control_ownership\exercise\src\main.rs
