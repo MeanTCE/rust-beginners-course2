@@ -1,0 +1,2 @@
+Hello Rust Programming!!
+สวัสดีจย้าา
